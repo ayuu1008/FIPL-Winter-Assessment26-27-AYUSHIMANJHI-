@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+index/
+
+.env
+.venv/
+.index_cache.json
+__pycache__/
+predictions.jsonl
